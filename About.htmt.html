@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us</title>
+    <style>
+        body{
+    margin:0;
+    padding:0;
+    font-family: Arial;
+    background:#f4f4f4;
+}
+
+.about{
+    text-align:center;
+    padding:100px 20px;
+    background:white;
+    width:60%;
+    margin:80px auto;
+    box-shadow:0px 0px 10px gray;
+    border-radius:10px;
+}
+
+/* Typing Animation */
+.typing{
+    font-size:30px;
+    white-space:nowrap;
+    overflow:hidden;
+    border-right:3px solid black;
+    width:0;
+    animation: typing 4s steps(30) infinite alternate,
+               blink 0.7s infinite;
+}
+
+@keyframes typing{
+    from{ width:0 }
+    to{ width:100% }
+}
+
+@keyframes blink{
+    50%{ border-color:transparent }
+}
+
+p{
+    margin-top:20px;
+    font-size:18px;
+    color:#555;
+}
+    </style>
+</head>
+<body>
+
+    <section class="about">
+        <h1 class="typing">Welcome To Our AL Zahoor Marquee</h1>
+
+        <p>
+            Hotel is a comfortable place where guests can stay, relax, and enjoy quality services such as clean rooms.
+            Marquee is a large decorated hall or tent used for weddings, parties, and special events, 
+            offering spacious seating, beautiful décor, and catering facilities.
+        </p>
+
+        <div class="photo">
+            <img src="78695.jpeg" alt="Photo 1">
+        </div>
+        <div class="photo">
+            <img src="124575.jpeg" alt="Photo 2">
+        </div>
+        <div class="photo">
+            <img src="7564892.jpeg" alt="Photo 3">
+        </div>
+        <div class="photo">
+            <img src="7889236.jpeg" alt="Photo 4">
+        </div>
+
+    </section>
+
+</body>
+</html>
